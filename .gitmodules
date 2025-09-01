@@ -1,0 +1,9 @@
+[submodule "Inventory-Feed-Multithreading-Assignment-Version-1"]
+	path = Inventory-Feed-Multithreading-Assignment-Version-1
+	url = https://github.com/Malikk077/Inventory-Feed-Multithreading-Assignment-Version-1.git
+[submodule "Inventory-Feed-Multithreading-Assignment-Version-2-using-runnable-"]
+	path = Inventory-Feed-Multithreading-Assignment-Version-2-using-runnable-
+	url = https://github.com/Malikk077/Inventory-Feed-Multithreading-Assignment-Version-2-using-runnable-.git
+[submodule "Inventory-Feed-Multithreading-Assignment-Version-3-fixedThreadpool-"]
+	path = Inventory-Feed-Multithreading-Assignment-Version-3-fixedThreadpool-
+	url = https://github.com/Malikk077/Inventory-Feed-Multithreading-Assignment-Version-3-fixedThreadpool-.git
